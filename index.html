@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<!-- Khai báo chuẩn tài liệu HTML5 -->
+<html lang="vi">
+<head>
+    <!-- Thiết lập bảng mã UTF-8 để hiển thị đầy đủ tiếng Việt có dấu -->
+    <meta charset="UTF-8">
+    <!-- Hỗ trợ hiển thị cân đối trên máy chiếu, laptop và điện thoại -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Gửi thông tin nguồn trang đúng chuẩn để trình phát YouTube không báo lỗi 153 -->
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <!-- Tiêu đề trang web hiển thị trên tab trình duyệt -->
+    <title>Ngày Âm nhạc Việt Nam 3/9 - Thuyết trình Tin học 12</title>
+
+    <!-- Phông chữ Be Vietnam Pro hiện đại, rõ nét khi chiếu máy chiếu (có phông dự phòng khi offline) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Liên kết tới tệp CSS riêng -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =================================================================
+         THANH ĐIỀU HƯỚNG (<nav>): Bám dính ở mép trên khi cuộn trang
+         ================================================================= -->
+    <nav class="thanh-dieu-huong" aria-label="Điều hướng bài thuyết trình">
+        <div class="nav-noi-dung">
+            <a href="#gioi-thieu" class="nav-link active">Giới thiệu 3/9</a>
+            <a href="#dong-chay" class="nav-link">1. Dòng chảy âm nhạc</a>
+            <a href="#cach-mang" class="nav-link">2. Âm nhạc cách mạng</a>
+            <a href="#hoc-duong" class="nav-link">3. Âm nhạc học đường</a>
+            <a href="#cong-dong" class="nav-link">4. Âm nhạc &amp; cộng đồng</a>
+            <a href="#goc-am-nhac" class="nav-link">5. Góc âm nhạc</a>
+        </div>
+    </nav>
+
+    <!-- =================================================================
+         PHẦN ĐẦU TRANG (<header>): Banner nổi bật + Giới thiệu Ngày 3/9
+         ================================================================= -->
+    <header id="gioi-thieu" class="khung-trang muc-theo-doi">
+        <!-- Banner chính có ảnh nền thực tế và chữ tiêu đề to đậm chèn lên trên -->
+        <div class="banner-chinh">
+            <div class="banner-lop-phu">
+                <span class="nhan-su-kien">BÀI THUYẾT TRÌNH MÔN TIN HỌC LỚP 12</span>
+                <h1>Ngày Âm nhạc Việt Nam 3/9: Tôn vinh giá trị âm nhạc dân tộc, lan tỏa tình yêu nghệ thuật</h1>
+                <p class="banner-mo-ta">
+                    Kỷ niệm sự kiện lịch sử ngày 3/9/1960 – Chủ tịch Hồ Chí Minh trực tiếp chỉ huy dàn nhạc và hợp xướng biểu diễn bài ca “Kết đoàn” tại Công viên Bách Thảo, Hà Nội.
+                </p>
+                <div class="banner-nut-nhom">
+                    <a href="#dong-chay" class="nut-chinh">Bắt đầu thuyết trình ↓</a>
+                    <a href="#goc-am-nhac" class="nut-phu">Tham gia Mini Quiz</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Khung giới thiệu Ngày Âm nhạc Việt Nam 3/9 và 3 mục đích cốt lõi -->
+        <section class="khung-muc">
+            <div class="tieu-de-muc">
+                <span class="so-muc">3/9</span>
+                <h2>Giới thiệu Ngày Âm nhạc Việt Nam 3/9</h2>
+            </div>
+
+            <p class="doan-mo-dau">
+                Từ năm 2010, Thủ tướng Chính phủ đã quyết định lấy ngày <strong>3 tháng 9</strong> hằng năm làm <strong>Ngày Âm nhạc Việt Nam</strong>. Đây là dịp để tôn vinh truyền thống vẻ vang của nền âm nhạc nước nhà và gắn kết nghệ thuật với đời sống tinh thần của nhân dân.
+            </p>
+
+            <h3 class="tieu-de-nho">3 mục đích cốt lõi của Ngày Âm nhạc Việt Nam 3/9</h3>
+            <div class="grid-3">
+                <article class="the-muc-dich">
+                    <span class="muc-dich-so">01</span>
+                    <h4>Tôn vinh giá trị âm nhạc dân tộc</h4>
+                    <p>Gìn giữ và phát huy các loại hình âm nhạc cổ truyền cùng dòng nhạc cách mạng hào hùng của Việt Nam.</p>
+                </article>
+                <article class="the-muc-dich">
+                    <span class="muc-dich-so">02</span>
+                    <h4>Cổ vũ đội ngũ sáng tạo nghệ thuật</h4>
+                    <p>Động viên các nhạc sĩ, nghệ sĩ sáng tác và biểu diễn nhiều tác phẩm có giá trị tư tưởng và nghệ thuật cao.</p>
+                </article>
+                <article class="the-muc-dich">
+                    <span class="muc-dich-so">03</span>
+                    <h4>Lan tỏa tình yêu nghệ thuật</h4>
+                    <p>Đưa âm nhạc đến gần hơn với cộng đồng và thế hệ trẻ, góp phần xây dựng đời sống văn hóa lành mạnh.</p>
+                </article>
+            </div>
+        </section>
+    </header>
+
+    <!-- =================================================================
+         NỘI DUNG CHÍNH (<main>): Gồm 5 mục thuyết trình rõ ràng
+         ================================================================= -->
+    <main class="khung-trang">
+
+        <!-- =============================================================
+             MỤC 1: DÒNG CHẢY ÂM NHẠC VIỆT NAM (5 GIAI ĐOẠN)
+             ============================================================= -->
+        <section id="dong-chay" class="khung-muc muc-theo-doi">
+            <div class="tieu-de-muc">
+                <span class="so-muc">01</span>
+                <h2>Dòng chảy âm nhạc Việt Nam (5 giai đoạn)</h2>
+            </div>
+
+            <!-- Giai đoạn 1: Truyền thống + Ảnh 3 nhạc cụ dân tộc -->
+            <article class="the-con">
+                <span class="nhan-giai-doan">Giai đoạn 1</span>
+                <h3>Âm nhạc truyền thống</h3>
+                <p>
+                    Âm nhạc truyền thống Việt Nam hình thành và phát triển qua hàng nghìn năm lịch sử với nhiều loại hình đặc sắc như dân ca các vùng miền, Nhã nhạc cung đình Huế, Ca trù, Chèo, Tuồng, Cải lương và Đờn ca tài tử. Các nhạc cụ dân tộc tiêu biểu gồm đàn tranh, đàn bầu, đàn tam, đàn nguyệt, sáo trúc...
+                </p>
+
+                <!-- Lưới 3 ảnh thật minh họa: Đàn tranh, Đàn bầu, Đàn tam -->
+                <div class="grid-3">
+                    <figure class="the-anh-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Dantranh_top02.jpg"
+                             alt="Hình ảnh thật đàn tranh truyền thống Việt Nam">
+                        <figcaption><strong>Đàn tranh</strong> – Âm thanh trong trẻo, giàu chất trữ tình</figcaption>
+                    </figure>
+
+                    <figure class="the-anh-card">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Thi%E1%BA%BFu_n%E1%BB%AF_ch%C6%A1i_%C4%91%C3%A0n_b%E1%BA%A7u.JPG"
+                             alt="Hình ảnh thật nghệ sĩ đang biểu diễn đàn bầu">
+                        <figcaption><strong>Đàn bầu</strong> – Nhạc cụ độc đáo chỉ có một dây</figcaption>
+                    </figure>
+
+                    <figure class="the-anh-card">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dan_tam_(three-stringed_lute)_-_Vietnam_Museum_of_Ethnology_-_Hanoi,_Vietnam_-_DSC02536.JPG"
+                             alt="Hình ảnh thật đàn tam trưng bày tại Bảo tàng Dân tộc học Việt Nam">
+                        <figcaption><strong>Đàn tam</strong> – Nhạc cụ ba dây trong dàn nhạc cổ truyền</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- Giai đoạn 2 & 3 xếp cân đối 2 cột -->
+            <div class="grid-2">
+                <article class="the-con">
+                    <span class="nhan-giai-doan">Giai đoạn 2</span>
+                    <h3>Trước Cách mạng tháng Tám (trước 1945)</h3>
+                    <p>
+                        Cuối thập niên 1930 đánh dấu sự ra đời của nền <strong>Tân nhạc Việt Nam</strong>. Các nhạc sĩ tiên phong như Văn Cao, Đặng Thế Phong, Lê Thương, Nguyễn Văn Tuyên... đã kết hợp hệ thống nhạc lý phương Tây với chất liệu ngũ cung và tâm hồn dân tộc, mở ra diện mạo mới cho ca khúc Việt Nam.
+                    </p>
+                </article>
+
+                <article class="the-con">
+                    <span class="nhan-giai-doan">Giai đoạn 3</span>
+                    <h3>Thời kỳ kháng chiến (1945 – 1975)</h3>
+                    <p>
+                        Trong hai cuộc kháng chiến chống thực dân Pháp và đế quốc Mỹ, âm nhạc trở thành vũ khí tinh thần mạnh mẽ cổ vũ quân và dân chiến đấu, lao động sản xuất. Nhiều tác phẩm bất hủ ra đời gắn liền với tên tuổi các nhạc sĩ Đỗ Nhuận, Phan Huỳnh Điểu, Hoàng Vân, Lưu Hữu Phước, Hoàng Việt...
+                    </p>
+                </article>
+            </div>
+
+            <!-- Giai đoạn 4: Sau 1975 + Bảng tác phẩm Nối vòng tay lớn -->
+            <article class="the-con">
+                <span class="nhan-giai-doan">Giai đoạn 4</span>
+                <h3>Sau năm 1975 (Đất nước thống nhất &amp; Đổi mới)</h3>
+                <p>
+                    Sau ngày đất nước thống nhất, âm nhạc Việt Nam mở rộng đề tài về tình yêu quê hương, hòa bình, xây dựng cuộc sống mới và tuổi trẻ. Nổi bật trong dòng chảy này là những ca khúc giàu tính nhân văn và gắn kết cộng đồng.
+                </p>
+
+                <!-- Bảng thông tin tác phẩm tiêu biểu "Nối vòng tay lớn" -->
+                <div class="khung-bang">
+                    <table class="bang-thong-tin">
+                        <thead>
+                            <tr>
+                                <th>Tên tác phẩm</th>
+                                <th>Nhạc sĩ sáng tác</th>
+                                <th>Bối cảnh / Thời gian</th>
+                                <th>Giá trị và ý nghĩa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Nối vòng tay lớn</strong></td>
+                                <td>Trịnh Công Sơn</td>
+                                <td>Sáng tác năm 1968, vang lên rộng rãi ngày 30/4/1975</td>
+                                <td>Khúc ca biểu tượng của tinh thần hòa hợp, đại đoàn kết dân tộc và khát vọng hòa bình trên mọi miền Tổ quốc.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </article>
+
+            <!-- Giai đoạn 5: Hội nhập và hiện đại -->
+            <article class="the-con">
+                <span class="nhan-giai-doan">Giai đoạn 5</span>
+                <h3>Thời kỳ hội nhập và hiện đại</h3>
+                <p>
+                    Âm nhạc Việt Nam hiện đại phát triển đa dạng với các thể loại Pop, Ballad, Rock, Rap, EDM... Đặc biệt, nhiều nghệ sĩ trẻ đã sáng tạo kết hợp nhạc hiện đại với chất liệu dân gian (chèo, quan họ, ngũ cung, sáo trúc, đàn tranh), giúp văn hóa Việt Nam vươn ra thế giới.
+                </p>
+            </article>
+        </section>
+
+        <!-- =============================================================
+             MỤC 2: ÂM NHẠC CÁCH MẠNG
+             ============================================================= -->
+        <section id="cach-mang" class="khung-muc muc-theo-doi">
+            <div class="tieu-de-muc">
+                <span class="so-muc">02</span>
+                <h2>Âm nhạc cách mạng</h2>
+            </div>
+
+            <article class="the-con">
+                <div class="bo-cuc-hai-cot">
+                    <div class="cot-chu">
+                        <h3>Nhạc Đỏ – Tiếng hát hào hùng của dân tộc</h3>
+                        <p>
+                            <strong>Âm nhạc cách mạng</strong> (thường gọi là <strong>nhạc Đỏ</strong>) là dòng nhạc gắn liền với lịch sử đấu tranh giành độc lập, thống nhất và xây dựng đất nước. Giai điệu nhạc Đỏ có tiết tấu khỏe khoắn, hào sảng, giàu lòng yêu nước và niềm tin tất thắng.
+                        </p>
+
+                        <h3>Nhạc sĩ và tác phẩm tiêu biểu</h3>
+                        <ul class="danh-sach">
+                            <li><strong>Văn Cao:</strong> <em>Tiến quân ca</em> (Quốc ca Việt Nam), <em>Trường ca sông Lô</em>.</li>
+                            <li><strong>Đỗ Nhuận:</strong> <em>Giải phóng Điện Biên</em>, <em>Hành quân xa</em>.</li>
+                            <li><strong>Hoàng Việt:</strong> <em>Tình ca</em>, <em>Nhạc rừng</em>.</li>
+                            <li><strong>Phạm Tuyên:</strong> <em>Như có Bác trong ngày đại thắng</em>, <em>Chiếc gậy Trường Sơn</em>.</li>
+                            <li><strong>Phan Huỳnh Điểu:</strong> <em>Cuộc đời vẫn đẹp sao</em>, <em>Sợi nhớ sợi thương</em>.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Ảnh thật minh họa nghệ thuật truyền thống - cách mạng -->
+                    <figure class="the-anh-card cot-anh">
+                        <img src="https://file3.qdnd.vn/data/images/0/2026/10/17/upload_2077/ah1.jpg?dpi=150&mode=crop&anchor=topcenter&quality=100&w=500"
+                             alt="Tiết mục biểu diễn nghệ thuật ca ngợi truyền thống dân tộc">
+                        <figcaption>Những giai điệu cách mạng và dân tộc luôn vang vọng trong các chương trình nghệ thuật lớn.</figcaption>
+                    </figure>
+                </div>
+
+                <!-- Video YouTube minh họa nhúng bằng thẻ <iframe> chuẩn tỷ lệ 16:9 -->
+                <div class="khu-vuc-video">
+                    <h3>Video minh họa âm nhạc cách mạng: “Cô Gái Mở Đường”</h3>
+                    <div class="khung-video">
+                        <!-- Phát trực tiếp video YouTube ngay trên trang web -->
+                        <!-- Ghi chú: Nếu mở web bằng tệp file:// mà trình duyệt chặn Referer (Lỗi 153),
+                             hãy mở bằng Live Server / GitHub Pages (http/https), hoặc thay iframe này bằng thẻ:
+                             <video controls width="100%"><source src="video/co-gai-mo-duong.mp4" type="video/mp4"></video> -->
+                        <iframe id="youtube-video"
+                                src="https://www.youtube.com/embed/q2evcToj9yQ?rel=0"
+                                title="Video Cô Gái Mở Đường - Âm nhạc cách mạng Việt Nam"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen></iframe>
+                    </div>
+                    <div class="video-hanh-dong">
+                        <a class="nut-youtube"
+                           href="https://www.youtube.com/watch?v=q2evcToj9yQ"
+                           target="_blank"
+                           rel="noopener noreferrer">▶ Mở trực tiếp video “Cô Gái Mở Đường” trên YouTube ↗</a>
+                        <p class="ghi-chu-nho">
+                            Liên kết dự phòng mở tab mới nếu mạng trường chặn nhúng.
+                        </p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- =============================================================
+             MỤC 3: ÂM NHẠC TRONG CUỘC SỐNG HỌC ĐƯỜNG 🎵 (ĐỦ 5 PHẦN)
+             ============================================================= -->
+        <section id="hoc-duong" class="khung-muc muc-theo-doi">
+            <div class="tieu-de-muc">
+                <span class="so-muc">03</span>
+                <h2>Âm nhạc trong cuộc sống học đường 🎵</h2>
+            </div>
+
+            <!-- Khu vực phát nhạc nền minh họa bằng thẻ <audio> chạy offline -->
+            <div class="hop-am-thanh">
+                <div class="am-thanh-chu">
+                    <span class="am-thanh-icon" aria-hidden="true">🎧</span>
+                    <div>
+                        <strong>Nhạc nền minh họa học đường (chạy offline)</strong>
+                        <p>Nhấn nút Play để phát giai điệu nhẹ nhàng trong lúc thuyết trình.</p>
+                    </div>
+                </div>
+                <audio controls preload="metadata" loop>
+                    <source src="audio/nhac-nen-hoc-duong.wav" type="audio/wav">
+                    Trình duyệt của bạn không hỗ trợ phát thẻ âm thanh HTML5.
+                </audio>
+            </div>
+
+            <!-- 3.1. Giới thiệu các hoạt động văn nghệ -->
+            <article class="the-con bo-cuc-hai-cot">
+                <div class="cot-chu">
+                    <h3>3.1. Giới thiệu các hoạt động văn nghệ</h3>
+                    <p>
+                        Trong trường học, học sinh thường tham gia biểu diễn văn nghệ vào các dịp như <strong>khai giảng</strong>, <strong>20/11</strong>, <strong>26/3</strong> và các <strong>hội diễn giữa các lớp</strong>. Đây là cơ hội để học sinh thể hiện tài năng ca hát, nhảy múa và giao lưu với nhau.
+                    </p>
+                </div>
+                <figure class="the-anh-card cot-anh">
+                    <img src="https://images2.thanhnien.vn/zoom/686_429/528068263637045248/2025/11/11/img1521-1762861091126112273152-0-107-1123-1903-crop-1762864224201403195483.jpeg"
+                         alt="Học sinh biểu diễn văn nghệ truyền thống trong trường học">
+                    <figcaption>Học sinh tham gia biểu diễn văn nghệ tại sân trường.</figcaption>
+                </figure>
+            </article>
+
+            <!-- 3.2. Câu lạc bộ âm nhạc -->
+            <article class="the-con bo-cuc-hai-cot dao-nguoc">
+                <div class="cot-chu">
+                    <h3>3.2. Câu lạc bộ âm nhạc</h3>
+                    <p>
+                        Nhà trường có thể thành lập câu lạc bộ âm nhạc dành cho những học sinh yêu thích nghệ thuật. Các thành viên có thể cùng nhau tập hát, chơi nhạc cụ, sáng tác và chuẩn bị những tiết mục biểu diễn trong các sự kiện của trường.
+                    </p>
+                </div>
+                <figure class="the-anh-card cot-anh">
+                    <img src="https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/9/18/son-ca-17897404531421207575329-3-0-1011-1920-crop-17897404624651345707811.jpg"
+                         alt="Học sinh tham gia giao lưu và luyện tập âm nhạc trong câu lạc bộ trường học">
+                    <figcaption>Học sinh cùng nhau giao lưu, tập luyện âm nhạc trong hoạt động ngoại khóa.</figcaption>
+                </figure>
+            </article>
+
+            <!-- 3.3. Các loại nhạc cụ -->
+            <article class="the-con">
+                <h3>3.3. Các loại nhạc cụ</h3>
+                <p>Một số nhạc cụ thường được sử dụng trong hoạt động học đường gồm:</p>
+
+                <div class="grid-4">
+                    <figure class="the-anh-card the-nhac-cu">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c2/Acoustic_guitar.jpg"
+                             alt="Đàn Guitar thùng mộc thật">
+                        <figcaption>
+                            <strong>Guitar</strong>
+                            <span>Đệm hát và biểu diễn.</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="the-anh-card the-nhac-cu">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Playing_the_piano_2.jpg"
+                             alt="Bàn phím đàn Piano thật">
+                        <figcaption>
+                            <strong>Piano</strong>
+                            <span>Chơi các bản nhạc nhẹ nhàng.</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="the-anh-card the-nhac-cu">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/Drum_kit.jpg"
+                             alt="Bộ trống thật">
+                        <figcaption>
+                            <strong>Trống</strong>
+                            <span>Giữ nhịp cho các tiết mục.</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="the-anh-card the-nhac-cu">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Vietnamese_flute.JPG"
+                             alt="Sáo trúc Việt Nam thật">
+                        <figcaption>
+                            <strong>Sáo trúc</strong>
+                            <span>Biểu diễn các bài nhạc truyền thống.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- 3.4. Vai trò của âm nhạc đối với học sinh -->
+            <article class="the-con bo-cuc-hai-cot">
+                <div class="cot-chu">
+                    <h3>3.4. Vai trò của âm nhạc đối với học sinh</h3>
+                    <p>
+                        Âm nhạc giúp học sinh giảm căng thẳng sau giờ học, phát triển khả năng sáng tạo, tăng sự tự tin và xây dựng tinh thần đoàn kết. Ngoài ra, âm nhạc còn giúp học sinh có thêm cơ hội khám phá sở thích và năng khiếu của bản thân.
+                    </p>
+                </div>
+                <figure class="the-anh-card cot-anh">
+                    <img src="https://cdn2.tuoitre.vn/zoom/515_322/471584752817336320/2026/2/6/img5317-1770360027755628672206-279-112-1612-2245-crop-17703629201411927993639.jpg"
+                         alt="Học sinh vui vẻ biểu diễn ban nhạc học đường cùng bạn bè">
+                    <figcaption>Âm nhạc giúp học sinh tự tin tỏa sáng và gắn kết bạn bè.</figcaption>
+                </figure>
+            </article>
+
+            <!-- 3.5. Kết luận -->
+            <article class="the-con khung-ket-luan">
+                <h3>3.5. Kết luận</h3>
+                <p>
+                    Âm nhạc góp phần làm cho môi trường học đường trở nên vui vẻ và năng động hơn. Vì vậy, nhà trường nên tạo điều kiện để học sinh tham gia các hoạt động văn nghệ và câu lạc bộ âm nhạc.
+                </p>
+            </article>
+        </section>
+
+        <!-- =============================================================
+             MỤC 4: ÂM NHẠC VÀ CỘNG ĐỒNG
+             ============================================================= -->
+        <section id="cong-dong" class="khung-muc muc-theo-doi">
+            <div class="tieu-de-muc">
+                <span class="so-muc">04</span>
+                <h2>Âm nhạc và cộng đồng</h2>
+            </div>
+
+            <article class="the-con">
+                <p class="doan-mo-dau">
+                    Không chỉ dừng lại trên sân khấu chuyên nghiệp hay trong trường học, âm nhạc còn đóng vai trò là nhịp cầu gắn kết cộng đồng. Thông qua các chương trình văn nghệ quần chúng, lễ hội truyền thống, đêm nhạc thiện nguyện và hoạt động bảo tồn di sản, âm nhạc giúp mọi thế hệ xích lại gần nhau, sẻ chia yêu thương và cùng giữ gìn bản sắc văn hóa dân tộc.
+                </p>
+
+                <!-- 2 ảnh thật kèm chú thích xếp lưới 2 cột đều nhau -->
+                <div class="grid-2">
+                    <figure class="the-anh-card the-anh-cong-dong">
+                        <img src="https://cdn2.tuoitre.vn/zoom/480_300/471584752817336320/2026/5/17/edit-file260516521-lon-17790496118271953408726-124-470-525-1111-crop-17790501282952138788216.jpeg"
+                             alt="Hoạt động âm nhạc cộng đồng lan tỏa năng lượng tích cực">
+                        <figcaption>Ảnh 1: Chương trình âm nhạc cộng đồng thu hút đông đảo người dân và các bạn trẻ tham gia.</figcaption>
+                    </figure>
+
+                    <figure class="the-anh-card the-anh-cong-dong">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Traditional_Vietnamese_Music.jpg"
+                             alt="Hòa tấu nhạc cụ dân tộc Việt Nam phục vụ công chúng">
+                        <figcaption>Ảnh 2: Nghệ sĩ hòa tấu nhạc cụ dân tộc giao lưu, đưa âm nhạc cổ truyền đến gần công chúng.</figcaption>
+                    </figure>
+                </div>
+            </article>
+        </section>
+
+        <!-- =============================================================
+             MỤC 5: GÓC ÂM NHẠC (MINI QUIZ ĐOÁN TÊN NHẠC CỤ DÂN TỘC)
+             Lưới 2x2 đều đẹp, thứ tự chuẩn Câu 1 -> 2 -> 3 -> 4
+             ============================================================= -->
+        <section id="goc-am-nhac" class="khung-muc muc-theo-doi">
+            <div class="tieu-de-muc">
+                <span class="so-muc">05</span>
+                <h2>Góc âm nhạc: Mini Quiz đoán tên nhạc cụ dân tộc</h2>
+            </div>
+            <p class="doan-mo-dau">
+                Quan sát hình ảnh từng nhạc cụ bên dưới, bấm chọn phương án bạn đoán hoặc nhấn <strong>“Xem đáp án”</strong> để kiểm tra trực tiếp cùng cả lớp!
+            </p>
+
+            <div class="quiz-grid">
+                <!-- Câu đố 1 -->
+                <article class="the-quiz" data-dap-an="B">
+                    <div class="quiz-khung-anh">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Dantranh_top02.jpg"
+                             alt="Hình ảnh câu đố 1 về nhạc cụ dân tộc">
+                        <span class="quiz-nhan">Câu 1</span>
+                    </div>
+                    <h3 class="quiz-cau-hoi">Đây là nhạc cụ truyền thống nào?</h3>
+                    <div class="quiz-lua-chon-nhom">
+                        <button type="button" class="nut-chon" data-chon="A">A. Đàn nguyệt</button>
+                        <button type="button" class="nut-chon" data-chon="B">B. Đàn tranh</button>
+                        <button type="button" class="nut-chon" data-chon="C">C. Đàn tỳ bà</button>
+                    </div>
+                    <details class="hop-dap-an">
+                        <summary>Xem đáp án</summary>
+                        <p><strong>Đáp án đúng: B. Đàn tranh</strong> – Nhạc cụ dây gảy truyền thống với nhiều dây và âm thanh thánh thót.</p>
+                    </details>
+                </article>
+
+                <!-- Câu đố 2 -->
+                <article class="the-quiz" data-dap-an="A">
+                    <div class="quiz-khung-anh">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Thi%E1%BA%BFu_n%E1%BB%AF_ch%C6%A1i_%C4%91%C3%A0n_b%E1%BA%A7u.JPG"
+                             alt="Hình ảnh câu đố 2 về nhạc cụ một dây">
+                        <span class="quiz-nhan">Câu 2</span>
+                    </div>
+                    <h3 class="quiz-cau-hoi">Nhạc cụ chỉ có 1 dây này tên là gì?</h3>
+                    <div class="quiz-lua-chon-nhom">
+                        <button type="button" class="nut-chon" data-chon="A">A. Đàn bầu</button>
+                        <button type="button" class="nut-chon" data-chon="B">B. Đàn nhị</button>
+                        <button type="button" class="nut-chon" data-chon="C">C. Đàn tam</button>
+                    </div>
+                    <details class="hop-dap-an">
+                        <summary>Xem đáp án</summary>
+                        <p><strong>Đáp án đúng: A. Đàn bầu</strong> – Nhạc cụ độc huyền cầm đặc trưng của người Việt, diễn tả rất giàu cảm xúc.</p>
+                    </details>
+                </article>
+
+                <!-- Câu đố 3 -->
+                <article class="the-quiz" data-dap-an="B">
+                    <div class="quiz-khung-anh">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dan_tam_(three-stringed_lute)_-_Vietnam_Museum_of_Ethnology_-_Hanoi,_Vietnam_-_DSC02536.JPG"
+                             alt="Hình ảnh câu đố 3 về nhạc cụ ba dây">
+                        <span class="quiz-nhan">Câu 3</span>
+                    </div>
+                    <h3 class="quiz-cau-hoi">Nhạc cụ ba dây này là đàn gì?</h3>
+                    <div class="quiz-lua-chon-nhom">
+                        <button type="button" class="nut-chon" data-chon="A">A. Đàn đáy</button>
+                        <button type="button" class="nut-chon" data-chon="B">B. Đàn tam</button>
+                        <button type="button" class="nut-chon" data-chon="C">C. Đàn cò</button>
+                    </div>
+                    <details class="hop-dap-an">
+                        <summary>Xem đáp án</summary>
+                        <p><strong>Đáp án đúng: B. Đàn tam</strong> – Tên gọi xuất phát từ đặc điểm có 3 dây, quen thuộc trong dàn nhạc chèo và nhã nhạc.</p>
+                    </details>
+                </article>
+
+                <!-- Câu đố 4 -->
+                <article class="the-quiz" data-dap-an="B">
+                    <div class="quiz-khung-anh">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Vietnamese_flute.JPG"
+                             alt="Hình ảnh câu đố 4 về nhạc cụ hơi bằng tre trúc">
+                        <span class="quiz-nhan">Câu 4</span>
+                    </div>
+                    <h3 class="quiz-cau-hoi">Nhạc cụ hơi làm từ tre/trúc này là gì?</h3>
+                    <div class="quiz-lua-chon-nhom">
+                        <button type="button" class="nut-chon" data-chon="A">A. Kèn bầu</button>
+                        <button type="button" class="nut-chon" data-chon="B">B. Sáo trúc</button>
+                        <button type="button" class="nut-chon" data-chon="C">C. Đàn T'rưng</button>
+                    </div>
+                    <details class="hop-dap-an">
+                        <summary>Xem đáp án</summary>
+                        <p><strong>Đáp án đúng: B. Sáo trúc</strong> – Nhạc cụ hơi gắn liền với làng quê Việt Nam và các tiết mục văn nghệ học đường.</p>
+                    </details>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =================================================================
+         CHÂN TRANG (<footer>)
+         ================================================================= -->
+    <footer class="chan-trang">
+        <p><strong>Bài thuyết trình môn Tin học lớp 12</strong> – Chủ đề: Ngày Âm nhạc Việt Nam 3/9</p>
+        <p>Tôn vinh giá trị âm nhạc dân tộc, lan tỏa tình yêu nghệ thuật • <a href="#gioi-thieu">Quay lại đầu trang ↑</a></p>
+    </footer>
+
+    <!-- =================================================================
+         JAVASCRIPT NHẸ: Đánh dấu mục đang xem trên thanh menu & tương tác Quiz
+         ================================================================= -->
+    <script>
+        // 1. Tự động làm nổi bật nút trên thanh điều hướng khi cuộn tới từng mục
+        const cacMuc = document.querySelectorAll(".muc-theo-doi");
+        const cacLinkNav = document.querySelectorAll(".nav-link");
+
+        const quanSatMuc = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        const idHienTai = entry.target.getAttribute("id");
+                        cacLinkNav.forEach((link) => {
+                            link.classList.toggle("active", link.getAttribute("href") === "#" + idHienTai);
+                        });
+                    }
+                });
+            },
+            { rootMargin: "-30% 0px -55% 0px" }
+        );
+
+        cacMuc.forEach((muc) => quanSatMuc.observe(muc));
+
+        // 2. Cho phép bấm chọn trực tiếp đáp án A / B / C trong phần Mini Quiz
+        document.querySelectorAll(".the-quiz").forEach((the) => {
+            const dapAnDung = the.dataset.dapAn;
+            const cacNut = the.querySelectorAll(".nut-chon");
+            const hopDapAn = the.querySelector(".hop-dap-an");
+
+            cacNut.forEach((nut) => {
+                nut.addEventListener("click", () => {
+                    cacNut.forEach((n) => n.classList.remove("chon-dung", "chon-sai"));
+                    if (nut.dataset.chon === dapAnDung) {
+                        nut.classList.add("chon-dung");
+                        hopDapAn.open = true; // Tự mở giải thích khi chọn đúng
+                    } else {
+                        nut.classList.add("chon-sai");
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
